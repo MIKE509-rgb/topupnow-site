@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Top-Up Now ht",
+  "short_name": "Top-Up Now",
+  "description": "Rechargez vos jeux et gérez votre wallet web avec MonCash ou Natcash.",
+  "lang": "fr-HT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f1eb",
+  "theme_color": "#202735",
+  "icons": [
+    {
+      "src": "./pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
