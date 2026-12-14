@@ -1,4 +1,4 @@
-const CACHE_NAME = "top-up-now-static-v2";
+const CACHE_NAME = "top-up-now-static-v3";
 const APP_ROOT = new URL("./", self.registration.scope);
 const PRECACHE = [
   APP_ROOT.href,
