@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://mike509-rgb.github.io/topupnow-site/sitemap.xml
