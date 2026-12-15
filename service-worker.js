@@ -1,4 +1,4 @@
-const CACHE_NAME = "top-up-now-static-c96ed2aa57d2";
+const CACHE_NAME = "top-up-now-static-e8bd647e845d";
 const APP_ROOT = new URL("./", self.registration.scope);
 const PRECACHE = [
   APP_ROOT.href,
@@ -6,6 +6,7 @@ const PRECACHE = [
   new URL("favicon.svg", APP_ROOT).href,
   new URL("pwa-icon-192.png", APP_ROOT).href,
   new URL("pwa-icon-512.png", APP_ROOT).href,
+  new URL("pwa-icon-maskable.png", APP_ROOT).href,
   new URL("top-up-now-logo-light.svg", APP_ROOT).href,
   new URL("top-up-now-logo-dark.svg", APP_ROOT).href,
 ];
