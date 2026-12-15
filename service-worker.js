@@ -1,4 +1,4 @@
-const CACHE_NAME = "top-up-now-static-7641b48ebf84";
+const CACHE_NAME = "top-up-now-static-fe98ac0f068d";
 const APP_ROOT = new URL("./", self.registration.scope);
 // A changed release cache refreshes the install icons on existing devices.
 const PRECACHE = [
