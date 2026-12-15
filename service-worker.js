@@ -1,4 +1,4 @@
-const CACHE_NAME = "top-up-now-static-v4";
+const CACHE_NAME = "top-up-now-static-v5";
 const APP_ROOT = new URL("./", self.registration.scope);
 const PRECACHE = [
   APP_ROOT.href,
@@ -12,7 +12,10 @@ const PRECACHE = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE)));
-  self.skipWaiting();
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data?.type === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
